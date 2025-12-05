@@ -1,0 +1,124 @@
+
+/* ========= GENERAL PAGE STYLING ========= */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f3f7ff; /* Light sky background */
+}
+
+/* ========= HEADER STYLING ========= */
+#top {
+    color: #003366;           /* Dark navy blue */
+    background-color: #cde1ff; /* Soft blue background */
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* ========= NAVIGATION LIST ========= */
+.nav {
+    list-style: none;
+    padding: 0;
+    background-color: #e8e8f0; /* Light gray lavender */
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.nav li {
+    display: inline;
+    margin-right: 20px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #0055cc;          /* brighter blue */
+    font-weight: bold;
+}
+
+.nav a:hover {
+    color: #ff6600;   /* orange on hover */
+}
+
+/* ========= TABLE STYLING ========= */
+table {
+    width: 60%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background-color: #ffffff; /* white table */
+}
+
+th, td {
+    border: 1px solid #444;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #5dade2; /* sky blue */
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f9ff; /* light blue row */
+}
+
+/* ========= FORM STYLING ========= */
+form div {
+    margin-bottom: 10px;
+}
+
+/* Style input fields */
+input[type="text"],
+input[type="email"],
+select {
+    padding: 5px;
+    width: 250px;
+    border: 1px solid #666;
+    border-radius: 4px;
+    background-color: #fafafa;
+}
+
+/* Focus effect */
+input:focus,
+select:focus {
+    border-color: #0066ff;
+    background-color: #eef4ff;
+}
+
+/* ========= BUTTON STYLING ========= */
+button {
+    padding: 8px 15px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Submit button */
+button[type="submit"] {
+    background-color: #28a745;  /* bright green */
+    color: white;
+    border: none;
+}
+
+button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+/* Reset button */
+button[type="reset"] {
+    background-color: #dc3545;  /* bright red */
+    color: white;
+    border: none;
+}
+
+button[type="reset"]:hover {
+    background-color: #c82333;
+}
+
+/* ========= BACK TO TOP LINK ========= */
+a {
+    color: #800080; /* purple */
+}
+
+a:hover {
+    color: #ff1493; /* deep pink */
+}

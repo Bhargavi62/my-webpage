@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Registration Page</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <!-- ======= Header Section ======= -->
+    <h1 id="top">Welcome to ABC Academy</h1>
+    <p>Your learning journey begins here!</p>
+
+    <!-- ======= Simple Navigation Using List ======= -->
+    <h2>Navigation</h2>
+    <ul>
+        <li><a href="#about">About Course</a></li>
+        <li><a href="#subjects">Subjects</a></li>
+        <li><a href="#timings">Class Timings</a></li>
+        <li><a href="#register">Register Now</a></li>
+    </ul>
+
+    <!-- ======= About Section ======= -->
+    <h2 id="about">About the Course</h2>
+    <p>This course teaches basic web development including HTML, CSS, and Forms.</p>
+
+    <!-- ======= Image Example ======= -->
+    <h3>Our Classroom</h3>
+    <img src="workplace.png" alt="Classroom Image" width="200">
+
+    <!-- ======= Table Example ======= -->
+    <h2 id="subjects">Subjects Covered</h2>
+    <table border="1">
+        <tr>
+            <th>Subject</th>
+            <th>Duration</th>
+            <th>Mode</th>
+        </tr>
+        <tr>
+            <td>HTML Basics</td>
+            <td>5 Days</td>
+            <td>Online</td>
+        </tr>
+        <tr>
+            <td>CSS Basics</td>
+            <td>5 Days</td>
+            <td>Online</td>
+        </tr>
+        <tr>
+            <td>Projects</td>
+            <td>3 Days</td>
+            <td>Offline</td>
+        </tr>
+    </table>
+
+    <!-- ======= List Example ======= -->
+    <h2 id="timings">Class Timings</h2>
+    <ol>
+        <li>Morning Batch – 9 AM</li>
+        <li>Afternoon Batch – 2 PM</li>
+        <li>Evening Batch – 6 PM</li>
+    </ol>
+
+    <!-- ======= Form Example ======= -->
+    <h2 id="register">Student Registration Form</h2>
+
+    <form action="#">
+
+        <!-- Using DIV to Group Form Fields -->
+        <div>
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter your name">
+        </div>
+
+        <br>
+
+        <div>
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email">
+        </div>
+
+        <br>
+
+        <div>
+            <label>Select Gender:</label><br>
+            <input type="radio" name="gender">Male
+            <input type="radio" name="gender">Female
+        </div>
+
+        <br>
+
+        <div>
+            <label>Select Course:</label>
+            <select>
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>JavaScript</option>
+            </select>
+        </div>
+
+        <br>
+
+        <div>
+            <label>Hobbies:</label><br>
+            <input type="checkbox">Reading
+            <input type="checkbox">Drawing
+        </div>
+
+        <br>
+
+        <button type="submit">Submit Form</button>
+        <button type="reset">Clear</button>
+
+    </form>
+
+    <!-- ======= Link to Jump Back to Top ======= -->
+    <p><a href="#top">Back to Top</a></p>
+
+</body>
+
+</html>
